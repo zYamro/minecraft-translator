@@ -1,0 +1,13 @@
+{
+  "required": true,
+  "package": "com.example.mctranslator.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "side": "client",
+  "mixins": [
+    "ChatHudMixin",
+    "ChatScreenMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,34 @@
+# Gradle
+.gradle/
+.gradle-cache/
+.gradle-user/
+build/
+gradle-app.setting
+
+# IDE
+.idea/
+*.iml
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+nul
+
+# Build artifacts
+build_output.txt
+build_error.txt
+build_run.bat
+build_wrapper.gradle
+build.gradle.bak
+hs_err_pid*.log
+replay_pid*.log
+
+# Test copies
+.codex-test-run
+.codex_test_run
+.codex_test_run_dir/
+
+# Claude / Codex
+.claude/

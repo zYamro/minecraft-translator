@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "id": "mctranslator",
+  "version": "${version}",
+  "name": "MC Translator",
+  "description": "Real-time chat translation mod using AI.",
+  "authors": [
+    "User"
+  ],
+  "contact": {
+    "homepage": "https://example.com/",
+    "sources": "https://github.com/example/mc-translator"
+  },
+  "license": "MIT",
+  "icon": "assets/mctranslator/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.example.mctranslator.McTranslatorClient"
+    ],
+    "main": [
+      "com.example.mctranslator.McTranslator"
+    ],
+    "modmenu": [
+      "com.example.mctranslator.config.ModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "mctranslator.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.15.11",
+    "minecraft": "~1.21",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*",
+    "cloth-config": "*"
+  }
+}
